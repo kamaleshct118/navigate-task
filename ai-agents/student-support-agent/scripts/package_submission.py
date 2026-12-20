@@ -22,6 +22,7 @@ PROJECT = Path(__file__).resolve().parent.parent
 INCLUDE = [
     "src", "tests", "prompts", "data", "docs", "samples", "scripts",
     "README.md", "DESIGN.md", "pyproject.toml", "assessment.json", ".env.example",
+    "GOOGLE_CLASSROOM_SUBMISSION.md",
 ]
 EXCLUDED_PARTS = {"__pycache__", ".pytest_cache", ".ruff_cache", ".venv", "venv"}
 EXCLUDED_SUFFIXES = {".pyc", ".db", ".sqlite"}
